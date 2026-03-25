@@ -26,6 +26,15 @@ When project files are added, this README should ideally be expanded with:
 - fabrication/assembly notes
 - images or renders of the board
 
+## Skill Areas This Repository Can Represent
+
+When PCB project files are added, this repository can showcase:
+
+- PCB design and hardware layout workflows
+- hardware documentation and revision tracking
+- manufacturing handoff preparation
+- communicating design intent through BOMs, diagrams, and notes
+
 ## Status
 
 Current status: placeholder repository with documentation scaffolding added.
